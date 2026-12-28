@@ -66,6 +66,16 @@ Coordination test
   Finger taps, hand flips and spiral drawing, with each hand compared and any shaking measured in
   millimetres.
 
+EMDR Bilateral Stimulation
+  https://emdr.benrichardson.dev
+  On-screen eye movements and left and right tones for clinicians trained in EMDR therapy, with ten
+  research-based presets.
+
+MSE Builder
+  https://mse-builder.benrichardson.dev
+  Write up a Mental State Examination from the keyboard, with a simple version and a full Australian
+  assessment. Nothing typed is saved or sent.
+
 Unflatten
   https://unflatten.benrichardson.dev
   A photograph is a flat sheet of colour, and to move a camera through one you need to know how far

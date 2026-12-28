@@ -240,6 +240,40 @@
       "date": "2026-12-28"
     },
     {
+      "name": "EMDR Bilateral Stimulation",
+      "slug": "emdr",
+      "icon": "eye",
+      "category": "health",
+      "description": "On-screen eye movements and left and right tones for clinicians trained in EMDR therapy, with ten research-based presets.",
+      "url": "https://emdr.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "emdr",
+        "therapy",
+        "eye-movements"
+      ],
+      "type": "tool",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "MSE Builder",
+      "slug": "mse-builder",
+      "icon": "list-checks",
+      "category": "health",
+      "description": "Write up a Mental State Examination from the keyboard, with a simple version and a full Australian assessment. Nothing typed is saved or sent.",
+      "url": "https://mse-builder.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "mental-health",
+        "notes",
+        "keyboard"
+      ],
+      "type": "tool",
+      "date": "2026-10-05"
+    },
+    {
       "name": "Unflatten",
       "slug": "unflatten",
       "icon": "layers",
