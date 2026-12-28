@@ -1,6 +1,244 @@
 {
-  "last_updated": "2026-08-27",
+  "last_updated": "2026-12-28",
   "tools": [
+    {
+      "name": "Balance reader",
+      "slug": "balance-reader",
+      "icon": "scale",
+      "category": "health",
+      "description": "Reads the four results of a sensory balance test against published figures for age and sex, and shows which sense a person leans on.",
+      "url": "https://balance-reader.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "balance",
+        "vestibular",
+        "force-plate"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Exam recorder",
+      "slug": "exam-recorder",
+      "icon": "clipboard-list",
+      "category": "health",
+      "description": "Records a neurological examination test by test and draws a picture of each sensory system, with every cut-off open to change.",
+      "url": "https://exam-recorder.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "neurology",
+        "examination",
+        "charts"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Eye trainer",
+      "slug": "eye-trainer",
+      "icon": "eye",
+      "category": "health",
+      "description": "Eye exercises for quick jumps, looking away, smooth following, moving stripes and near focus, with a paper behind each setting.",
+      "url": "https://eye-trainer.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "vision",
+        "eye-movements",
+        "exercises"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Beat trainer",
+      "slug": "beat-trainer",
+      "icon": "music",
+      "category": "health",
+      "description": "Clap or tap along with a steady beat. The microphone times every clap to a few thousandths of a second.",
+      "url": "https://beat-trainer.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "rhythm",
+        "timing",
+        "web-audio"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Laser targets",
+      "slug": "laser-targets",
+      "icon": "crosshair",
+      "category": "health",
+      "description": "Targets, mazes and paths on a TV for a laser worn on the head. A webcam can score the hits.",
+      "url": "https://laser-targets.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "neck",
+        "vestibular",
+        "webcam"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Reaction panel",
+      "slug": "reaction-panel",
+      "icon": "timer",
+      "category": "health",
+      "description": "A reaction light panel on a touchscreen, with gap, overlap and opposite-side modes used in eye movement research.",
+      "url": "https://reaction-panel.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "reaction-time",
+        "touchscreen",
+        "attention"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Gaze coach",
+      "slug": "gaze-coach",
+      "icon": "target",
+      "category": "health",
+      "description": "Paced head movements with a steady target, plus a reading chart to use while the head moves.",
+      "url": "https://gaze-coach.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "vestibular",
+        "gaze-stability",
+        "exercises"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Upright test",
+      "slug": "upright-test",
+      "icon": "compass",
+      "category": "health",
+      "description": "How close to true vertical can you set a line in the dark? The bucket test, on a phone or a screen.",
+      "url": "https://upright-test.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "vestibular",
+        "motion-sensor",
+        "balance"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Neck position test",
+      "slug": "neck-position-test",
+      "icon": "scan-face",
+      "category": "health",
+      "description": "Turn your head with eyes closed, come back to centre, and measure how far off you land with a laser, a webcam or a phone.",
+      "url": "https://neck-position-test.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "neck",
+        "proprioception",
+        "webcam"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Home program",
+      "slug": "home-program",
+      "icon": "house",
+      "category": "health",
+      "description": "Build a home exercise program and hand over the whole plan in a link, a QR code or a printed sheet. Nothing is stored on a server.",
+      "url": "https://home-program.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "exercises",
+        "planner",
+        "qr"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Eye movement lab",
+      "slug": "eye-movement-lab",
+      "icon": "scan-eye",
+      "category": "health",
+      "description": "Times eye movements with an ordinary webcam. The picture never leaves the device.",
+      "url": "https://eye-movement-lab.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "eye-tracking",
+        "webcam",
+        "experimental"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Sway test",
+      "slug": "sway-test",
+      "icon": "waves",
+      "category": "health",
+      "description": "Balance measured with a phone held to the chest, and a sound that guides the body back to centre.",
+      "url": "https://sway-test.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "balance",
+        "motion-sensor",
+        "sonification"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Walking test",
+      "slug": "walking-test",
+      "icon": "footprints",
+      "category": "health",
+      "description": "Times every stride with a phone in the pocket, alone or while counting backward, plus stand-walk-turn and stepping on the spot.",
+      "url": "https://walking-test.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "gait",
+        "motion-sensor",
+        "dual-task"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Coordination test",
+      "slug": "coordination-test",
+      "icon": "hand",
+      "category": "health",
+      "description": "Finger taps, hand flips and spiral drawing, with each hand compared and any shaking measured in millimetres.",
+      "url": "https://coordination-test.benrichardson.dev",
+      "repo": null,
+      "tags": [
+        "health",
+        "tremor",
+        "pencil",
+        "tapping"
+      ],
+      "type": "tool",
+      "date": "2026-12-28"
+    },
     {
       "name": "Unflatten",
       "slug": "unflatten",

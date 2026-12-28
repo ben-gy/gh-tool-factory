@@ -1,5 +1,71 @@
 === Tools ===
 
+Balance reader
+  https://balance-reader.benrichardson.dev
+  Reads the four results of a sensory balance test against published figures for age and sex, and
+  shows which sense a person leans on.
+
+Exam recorder
+  https://exam-recorder.benrichardson.dev
+  Records a neurological examination test by test and draws a picture of each sensory system, with
+  every cut-off open to change.
+
+Eye trainer
+  https://eye-trainer.benrichardson.dev
+  Eye exercises for quick jumps, looking away, smooth following, moving stripes and near focus, with
+  a paper behind each setting.
+
+Beat trainer
+  https://beat-trainer.benrichardson.dev
+  Clap or tap along with a steady beat. The microphone times every clap to a few thousandths of a
+  second.
+
+Laser targets
+  https://laser-targets.benrichardson.dev
+  Targets, mazes and paths on a TV for a laser worn on the head. A webcam can score the hits.
+
+Reaction panel
+  https://reaction-panel.benrichardson.dev
+  A reaction light panel on a touchscreen, with gap, overlap and opposite-side modes used in eye
+  movement research.
+
+Gaze coach
+  https://gaze-coach.benrichardson.dev
+  Paced head movements with a steady target, plus a reading chart to use while the head moves.
+
+Upright test
+  https://upright-test.benrichardson.dev
+  How close to true vertical can you set a line in the dark? The bucket test, on a phone or a
+  screen.
+
+Neck position test
+  https://neck-position-test.benrichardson.dev
+  Turn your head with eyes closed, come back to centre, and measure how far off you land with a
+  laser, a webcam or a phone.
+
+Home program
+  https://home-program.benrichardson.dev
+  Build a home exercise program and hand over the whole plan in a link, a QR code or a printed
+  sheet. Nothing is stored on a server.
+
+Eye movement lab
+  https://eye-movement-lab.benrichardson.dev
+  Times eye movements with an ordinary webcam. The picture never leaves the device.
+
+Sway test
+  https://sway-test.benrichardson.dev
+  Balance measured with a phone held to the chest, and a sound that guides the body back to centre.
+
+Walking test
+  https://walking-test.benrichardson.dev
+  Times every stride with a phone in the pocket, alone or while counting backward, plus stand-walk-
+  turn and stepping on the spot.
+
+Coordination test
+  https://coordination-test.benrichardson.dev
+  Finger taps, hand flips and spiral drawing, with each hand compared and any shaking measured in
+  millimetres.
+
 Unflatten
   https://unflatten.benrichardson.dev
   A photograph is a flat sheet of colour, and to move a camera through one you need to know how far
